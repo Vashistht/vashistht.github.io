@@ -10,7 +10,8 @@ nav_order: 1
 
 <!-- _pages/publications.md -->
 
-<p style="color: var(--global-text-color-light); font-size: 1rem; margin-bottom: 1.5rem; font-weight: 600;">*denotes equal contribution and co-lead of the project</p>
+<p style="color: var(--global-text-color-light); font-size: 1rem; margin-bottom: 0.4rem;">For a complete list (including earlier physics and mathematics work), see <a href="https://scholar.google.com/citations?user=vgt6Y5wAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>.</p>
+<p style="color: var(--global-text-color-light); font-size: 0.95rem; margin-bottom: 1.5rem; font-weight: 600;">*denotes equal contribution and co-lead of the project</p>
 <!-- # can u make it bold -->
 <!-- Bibsearch Feature -->
 
@@ -18,6 +19,6 @@ nav_order: 1
 
 <div class="publications">
 
-{% bibliography -q @*[author~=Vashisth] %}
+{% bibliography -q @*[category=ml] %}
 
 </div>

@@ -28,6 +28,33 @@ layout: default
 
     <article>
       <div class="cv">
+        {% if page.cv_pdf and site.data.cv == blank %}
+          <div class="mb-3">
+            <a
+              href="{{ page.cv_pdf | prepend: 'assets/pdf/' | relative_url }}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-sm z-depth-0"
+              style="border: 1px solid var(--global-theme-color); color: var(--global-theme-color); text-transform: none; font-weight: 500;"
+            >
+              <i class="fa-solid fa-file-pdf mr-1"></i> Open / Download PDF
+            </a>
+          </div>
+          <div style="width: 100%; height: 82vh; min-height: 700px; border: 1px solid var(--global-divider-color); border-radius: 8px; overflow: hidden;">
+            <iframe
+              src="{{ page.cv_pdf | prepend: 'assets/pdf/' | relative_url }}#view=FitH"
+              width="100%"
+              height="100%"
+              style="border: none;"
+              title="Curriculum Vitae PDF"
+            >
+              <p>
+                Your browser does not support inline PDF viewing.
+                <a href="{{ page.cv_pdf | prepend: 'assets/pdf/' | relative_url }}">Download the CV PDF here</a>.
+              </p>
+            </iframe>
+          </div>
+        {% endif %}
         {% for entry in site.data.cv %}
           <a class="anchor" id="{{ entry.title }}"></a>
           <div class="card mt-3 p-3">

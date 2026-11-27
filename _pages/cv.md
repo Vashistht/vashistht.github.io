@@ -6,10 +6,7 @@ nav_title: cv
 nav: true
 nav_order: 2
 cv_pdf: Vashisth_Tiwari_CV.pdf
-cv_update_date: 2026/09/30
-description: Please find attached my CV for more details.
-toc:
-  sidebar: left
+cv_update_date: 2026/11/27
 ---
 
 <!-- cv_pdf: VashisthTiwari.pdf

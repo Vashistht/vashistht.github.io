@@ -7,7 +7,7 @@ first_name: Vashisth
 middle_name:
 last_name: Tiwari
 email: vashistt@cs.cmu.edu
-description: this is the personal website of Vashisth Tiwari / Vash Tiwari, a graduate student at Carnegie Mellon. # he/him # the ">" symbol means to ignore newlines until "footer_text:" वशिष्ठ तिवारी |
+description: this is the personal website of Vashisth Tiwari / Vash Tiwari, a PhD student at Carnegie Mellon. # he/him # the ">" symbol means to ignore newlines until "footer_text:" वशिष्ठ तिवारी |
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
@@ -61,9 +61,9 @@ max_width: 1000px # 1200px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
 serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+og_image: https://vashistht.github.io/assets/img/prof_pic_2.jpg # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Social integration

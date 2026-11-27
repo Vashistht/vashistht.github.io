@@ -29,17 +29,17 @@ social: true
 
 <!-- <h6 style="padding-left: 5px;">Hi! 👋</h6> -->
 
- Hi! 👋
+Hi! 👋
 
-  I'm a PhD student at Carnegie Mellon University's [LTI](https://www.lti.cs.cmu.edu), advised by [Emma Strubell](https://strubell.github.io/) and
-  [Zico Kolter](https://zicokolter.com/). Previously, I completed my *master's* at CMU and a *bachelor's in Physics and Mathematics* at the University of
-  Rochester.
+I'm a PhD student at Carnegie Mellon University's [LTI](https://www.lti.cs.cmu.edu), advised by [Emma Strubell](https://strubell.github.io/) and [Zico Kolter](https://zicokolter.com/). Previously, I completed my master's at CMU and my bachelor's in Physics and Mathematics at the University of Rochester.
 
-  I'm broadly interested in bringing some formalism and better understanding to how and why LLM training methods work, and in improving the efficiency
-  of LLMs (through better data and improved training dynamics). My work so far has focused on distillation and
-  reinforcement learning during post-training.
+I'm currently interested in **LLM post-training** (RL and distillation) and better understanding **training dynamics**.
 
-  I've been fortunate to learn from wonderful mentors: [Oleksii](http://kuchaev.com) and [Adi](https://arendu.github.io) at Nvidia (summer 2026), [Giulia DeSalvo](https://research.google/people/106565/) at DeepMind (summer 2025), and [Beidi Chen](https://www.andrew.cmu.edu/user/beidic/), [Lucio Dery](https://ldery.github.io/#), [Clara Na](https://clarasna.com/) at CMU.
+I've been fortunate to work with great mentors:
+
+- **NVIDIA** ([Nemotron](https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/) Post-Training), with [Adi Renduchintala](https://arendu.github.io) and [Oleksii Kuchaiev](http://kuchaev.com)
+- **DeepMind**, with [Giulia DeSalvo](https://research.google/people/106565/)
+- **CMU**, with [Beidi Chen](https://www.andrew.cmu.edu/user/beidic/), [Lucio Dery](https://ldery.github.io/#), and [Clara Na](https://clarasna.com/)
 <!-- , Malcolm Boshier, and [Machiel Blok](https://labsites.rochester.edu/bloklab/). -->
 
 

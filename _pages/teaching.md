@@ -131,7 +131,7 @@ nav_title: teaching
   <div class="meta">Instructors: <a href="https://www.phontron.com/">Graham Neubig</a>, <a href="https://www.cs.cmu.edu/~abertsch/">Amanda Bertsch</a></div>
   <hr class="divider">
   <ul class="duties">
-    <li>Designed assignments and the final project on online LLM inference and accuracy-throughput tradeoffs for the first offering of the course</li>
+    <li>Designed assignments and the final project on LLM inference and accuracy-throughput tradeoffs for the first offering of the course</li>
     <li>Held office hours and helped students debug inference implementations</li>
   </ul>
   <div class="course-link">
@@ -161,7 +161,7 @@ nav_title: teaching
   <ul class="course-list">
     <li><span><strong>Quantum Theory</strong> <span class="who">· <a href="https://labsites.rochester.edu/nicholgroup/">John Nichol</a></span></span><span class="teaching-date">Spring 2023</span></li>
     <li><span><strong>Advanced Electromagnetism</strong> <span class="who">· <a href="https://gourdain.pas.rochester.edu">Pierre Gourdain</a></span></span><span class="teaching-date">Fall 2022</span></li>
-    <li><span><strong>Introduction to Python</strong></span><span class="teaching-date">Fall 2021</span></li>
+    <li><span><strong>Introduction to Python</strong> <span class="who">· <a href="https://www.sarkis.info">Richard Sarkis</a></span></span><span class="teaching-date">Fall 2021</span></li>
     <li><span><strong>Honors Physics</strong> <span class="who">· <a href="https://www.optica.org/about/newsroom/obituaries/2025/joseph_eberly/">the late Joseph Eberly</a></span></span><span class="teaching-date">Spring 2021</span></li>
   </ul>
   <hr class="divider">
