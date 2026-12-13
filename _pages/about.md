@@ -37,9 +37,11 @@ I'm currently interested in **LLM post-training** (RL and distillation) and bett
 
 I've been fortunate to work with great mentors:
 
-- **NVIDIA** ([Nemotron](https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/) Post-Training), with [Adi Renduchintala](https://arendu.github.io) and [Oleksii Kuchaiev](http://kuchaev.com)
-- **DeepMind**, with [Giulia DeSalvo](https://research.google/people/106565/)
-- **CMU**, with [Beidi Chen](https://www.andrew.cmu.edu/user/beidic/), [Lucio Dery](https://ldery.github.io/#), and [Clara Na](https://clarasna.com/)
+<ul class="mentors-list">
+  <li><a class="org-link" href="https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/">NVIDIA</a> (Nemotron Post-Training), with <a class="mentor-link" href="https://arendu.github.io">Adi Renduchintala</a> and <a class="mentor-link" href="http://kuchaev.com">Oleksii Kuchaiev</a></li>
+  <li><a class="org-link" href="https://deepmind.google/">DeepMind</a>, with <a class="mentor-link" href="https://research.google/people/106565/">Giulia DeSalvo</a></li>
+  <li><a class="org-link" href="https://www.cmu.edu/">CMU</a>, with <a class="mentor-link" href="https://www.andrew.cmu.edu/user/beidic/">Beidi Chen</a>, <a class="mentor-link" href="https://ldery.github.io/#">Lucio Dery</a>, and <a class="mentor-link" href="https://clarasna.com/">Clara Na</a></li>
+</ul>
 <!-- , Malcolm Boshier, and [Machiel Blok](https://labsites.rochester.edu/bloklab/). -->
 
 
@@ -99,6 +101,41 @@ I've been fortunate to work with great mentors:
 </div>
 
 <style>
+.mentors-list {
+  margin-top: 0.4rem;
+  padding-left: 1.25rem;
+}
+
+.mentors-list li {
+  margin-bottom: 0.3rem;
+}
+
+.mentors-list a.org-link {
+  font-weight: 700;
+  color: var(--global-theme-color);
+  text-decoration: none;
+}
+
+.mentors-list a.org-link:hover {
+  text-decoration: underline;
+}
+
+.mentors-list a.mentor-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: rgba(0, 0, 0, 0.25);
+  text-underline-offset: 2px;
+}
+
+html[data-theme="dark"] .mentors-list a.mentor-link {
+  text-decoration-color: rgba(255, 255, 255, 0.28);
+}
+
+.mentors-list a.mentor-link:hover {
+  color: var(--global-theme-color);
+  text-decoration-color: var(--global-theme-color);
+}
+
 .research-card {
   background-color: var(--global-card-bg-color);
   border-radius: 12px;
