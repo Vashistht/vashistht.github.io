@@ -31,17 +31,13 @@ social: true
 
 Hi! 👋
 
-I'm a PhD student at Carnegie Mellon University's [LTI](https://www.lti.cs.cmu.edu), advised by [Emma Strubell](https://strubell.github.io/) and [Zico Kolter](https://zicokolter.com/). Previously, I completed my master's at CMU and my bachelor's in Physics and Mathematics at the University of Rochester.
+I'm a PhD student at Carnegie Mellon University's [LTI](https://www.lti.cs.cmu.edu), advised by [Emma Strubell](https://strubell.github.io/) and [Zico Kolter](https://zicokolter.com/). Previously, I completed my master's at CMU and my bachelor's in *Physics and Mathematics* at the University of Rochester. I'm also a [UWC](https://www.uwcmahindracollege.org/) alum.
 
 I'm currently interested in **LLM post-training** (RL and distillation) and better understanding **training dynamics**.
 
-I've been fortunate to work with great mentors:
-
-<ul class="mentors-list">
-  <li><a class="org-link" href="https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/">NVIDIA</a> (Nemotron Post-Training), with <a class="mentor-link" href="https://arendu.github.io">Adi Renduchintala</a> and <a class="mentor-link" href="http://kuchaev.com">Oleksii Kuchaiev</a></li>
-  <li><a class="org-link" href="https://deepmind.google/">DeepMind</a>, with <a class="mentor-link" href="https://research.google/people/106565/">Giulia DeSalvo</a></li>
-  <li><a class="org-link" href="https://www.cmu.edu/">CMU</a>, with <a class="mentor-link" href="https://www.andrew.cmu.edu/user/beidic/">Beidi Chen</a>, <a class="mentor-link" href="https://ldery.github.io/#">Lucio Dery</a>, and <a class="mentor-link" href="https://clarasna.com/">Clara Na</a></li>
-</ul>
+<p class="mentors-prose">
+  I've been fortunate to work with great mentors: <a class="mentor-link" href="https://arendu.github.io">Adi Renduchintala</a> and <a class="mentor-link" href="http://kuchaev.com">Oleksii Kuchaiev</a> at <a class="org-link" href="https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/">NVIDIA</a> (Nemotron Post-Training), <a class="mentor-link" href="https://research.google/people/106565/">Giulia DeSalvo</a> at <a class="org-link" href="https://deepmind.google/">DeepMind</a>, and <a class="mentor-link" href="https://www.andrew.cmu.edu/user/beidic/">Beidi Chen</a>, <a class="mentor-link" href="https://ldery.github.io/#">Lucio Dery</a>, and <a class="mentor-link" href="https://clarasna.com/">Clara Na</a> at <a class="org-link" href="https://www.cmu.edu/">CMU</a>.
+</p>
 <!-- , Malcolm Boshier, and [Machiel Blok](https://labsites.rochester.edu/bloklab/). -->
 
 
@@ -101,39 +97,24 @@ I've been fortunate to work with great mentors:
 </div>
 
 <style>
-.mentors-list {
-  margin-top: 0.4rem;
-  padding-left: 1.25rem;
-}
-
-.mentors-list li {
-  margin-bottom: 0.3rem;
-}
-
-.mentors-list a.org-link {
+.mentors-prose a.org-link {
   font-weight: 700;
   color: var(--global-theme-color);
   text-decoration: none;
 }
 
-.mentors-list a.org-link:hover {
+.mentors-prose a.org-link:hover {
   text-decoration: underline;
 }
 
-.mentors-list a.mentor-link {
+.mentors-prose a.mentor-link {
   color: inherit;
-  text-decoration: underline;
-  text-decoration-color: rgba(0, 0, 0, 0.25);
-  text-underline-offset: 2px;
+  text-decoration: none;
 }
 
-html[data-theme="dark"] .mentors-list a.mentor-link {
-  text-decoration-color: rgba(255, 255, 255, 0.28);
-}
-
-.mentors-list a.mentor-link:hover {
+.mentors-prose a.mentor-link:hover {
   color: var(--global-theme-color);
-  text-decoration-color: var(--global-theme-color);
+  text-decoration: underline;
 }
 
 .research-card {
