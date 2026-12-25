@@ -167,17 +167,17 @@ disqus_shortname: al-folio # put your disqus shortname
 external_sources:
   # - name: medium.com
     # rss_url: https://medium.com/@al-folio/feed
-  - name: Blog on MagicDec
+  - name: Infini AI Lab
     posts:
       - url: https://infini-ai-lab.github.io/MagicDec/
         published_date: 2024-08-23
-        display_name: "Blog with Infini AI Lab"
+        display_name: "Blog w/ Infini AI Lab"
 
-  - name: together.ai blog on MagicDec
+  - name: Together.ai
     posts:
       - url: "https://www.together.ai/blog/speculative-decoding-for-high-throughput-long-context-inference"
         published_date: 2024-09-05
-        display_name: "Blog with Together.ai"
+        display_name: "Blog w/ Together.ai"
 
 
 # -----------------------------------------------------------------------------
@@ -324,7 +324,7 @@ jekyll-archives:
 
 # display_tags: ["formatting", "images", "links", "math", "code", "blockquotes"] # these tags will be displayed on the front page of your blog
 display_tags: ["projects", "thoughts", "blogs", "reviews"] # these tags will be displayed on the front page of your blog
-display_categories: ["external-services"] # these categories will be displayed on the front page of your blog
+# display_categories: ["external-services"] # these categories will be displayed on the front page of your blog
 
 # -----------------------------------------------------------------------------
 # Jekyll Scholar

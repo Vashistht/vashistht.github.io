@@ -792,7 +792,9 @@ article h2 {
 .tag-category-list {
   border-bottom: 1px solid var(--global-divider-color);
   text-align: center;
-  padding-top: 1rem;
+  padding-top: 0.4rem;
+  padding-bottom: 0.4rem;
+  font-size: 0.9rem;
 
   ul {
     justify-content: center;
@@ -802,7 +804,8 @@ article h2 {
     li {
       list-style: none;
       display: inline-block;
-      padding: 1rem 0.5rem;
+      padding: 0.35rem 0.4rem;
+      margin-bottom: 0;
       color: var(--global-text-color-light);
     }
   }
@@ -816,26 +819,40 @@ article h2 {
 
 .post-list {
   margin: 0;
-  margin-bottom: 40px;
+  margin-bottom: 32px;
   padding: 0;
 
   li {
-    border-bottom: 2px solid var(--global-divider-color);
+    border-bottom: 1px solid var(--global-divider-color);
     list-style: none;
-    padding-top: 2rem;
-    padding-bottom: 2rem;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+
+    h3 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      line-height: 1.35;
+      margin-bottom: 0.3rem;
+    }
+
+    p {
+      font-size: 0.92rem;
+      line-height: 1.5;
+      margin-bottom: 0.35rem;
+    }
 
     .post-meta {
       color: var(--global-text-color-light);
-      font-size: 0.875rem;
+      font-size: 0.8rem;
       margin-bottom: 0;
     }
 
     .post-tags {
       color: var(--global-text-color-light);
-      font-size: 0.875rem;
-      padding-top: 0.25rem;
+      font-size: 0.8rem;
+      padding-top: 0.15rem;
       padding-bottom: 0;
+      margin-bottom: 0;
     }
 
     a {

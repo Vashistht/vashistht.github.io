@@ -36,7 +36,7 @@ I'm a PhD student at Carnegie Mellon University's [LTI](https://www.lti.cs.cmu.e
 I'm currently interested in **LLM post-training** (RL and distillation) and better understanding **training dynamics**.
 
 <p class="mentors-prose">
-  I've been fortunate to work with great mentors: <a class="mentor-link" href="https://arendu.github.io">Adi Renduchintala</a> and <a class="mentor-link" href="http://kuchaev.com">Oleksii Kuchaiev</a> at <a class="org-link" href="https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/">NVIDIA</a> (Nemotron Post-Training), <a class="mentor-link" href="https://research.google/people/106565/">Giulia DeSalvo</a> at <a class="org-link" href="https://deepmind.google/">DeepMind</a>, and <a class="mentor-link" href="https://www.andrew.cmu.edu/user/beidic/">Beidi Chen</a>, <a class="mentor-link" href="https://ldery.github.io/#">Lucio Dery</a>, and <a class="mentor-link" href="https://clarasna.com/">Clara Na</a> at <a class="org-link" href="https://www.cmu.edu/">CMU</a>.
+  I've been fortunate to work with great mentors: <a class="mentor-link" href="https://arendu.github.io">Adi Renduchintala</a> and <a class="mentor-link" href="http://kuchaev.com">Oleksii Kuchaiev</a> at <strong>NVIDIA</strong> (<a class="mentor-link" href="https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/">Nemotron</a> Post-Training), <a class="mentor-link" href="https://research.google/people/106565/">Giulia DeSalvo</a> at <strong>DeepMind</strong>, and <a class="mentor-link" href="https://www.andrew.cmu.edu/user/beidic/">Beidi Chen</a>, <a class="mentor-link" href="https://ldery.github.io/#">Lucio Dery</a>, and <a class="mentor-link" href="https://clarasna.com/">Clara Na</a> at <strong>CMU</strong>.
 </p>
 <!-- , Malcolm Boshier, and [Machiel Blok](https://labsites.rochester.edu/bloklab/). -->
 
@@ -97,16 +97,6 @@ I'm currently interested in **LLM post-training** (RL and distillation) and bett
 </div>
 
 <style>
-.mentors-prose a.org-link {
-  font-weight: 700;
-  color: var(--global-theme-color);
-  text-decoration: none;
-}
-
-.mentors-prose a.org-link:hover {
-  text-decoration: underline;
-}
-
 .mentors-prose a.mentor-link {
   color: inherit;
   text-decoration: none;

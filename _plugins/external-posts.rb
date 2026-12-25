@@ -92,7 +92,7 @@ module ExternalPosts
       # Find the current post config to get the display_name
       post_config = @current_post_config
       if post_config && post_config['display_name']
-        title = "[#{post_config['display_name']}] #{title}"
+        title = "#{title} [#{post_config['display_name']}]"
       end
       
       description = parsed_html.at('head meta[name="description"]')&.attr('content') || ''
