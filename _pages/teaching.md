@@ -13,82 +13,24 @@ nav_title: teaching
   background-color: var(--global-card-bg-color);
   border-radius: 0 12px 12px 0;
   border-left: 3px solid var(--global-theme-color);
-  padding: 24px 28px;
+  padding: 20px 26px;
   margin-bottom: 20px;
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
 }
 
-.teaching-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  margin-bottom: 8px;
-}
-
-.teaching-card h3 {
-  margin: 0;
-  font-size: 1.2rem;
-  font-weight: 600;
-  flex: 1;
-}
-
 .teaching-date {
   color: var(--global-text-color-light);
-  font-size: 0.95rem;
+  font-size: 0.92rem;
   white-space: nowrap;
   margin-left: 16px;
-}
-
-.teaching-card .meta {
-  color: var(--global-text-color-light);
-  font-size: 1rem;
-  margin-bottom: 12px;
-}
-
-.teaching-card .meta a {
-  color: var(--global-theme-color);
-  font-size: 1.05rem;
 }
 
 .teaching-card .divider {
   border: none;
   border-top: 1px solid var(--global-divider-color);
-  margin: 14px 0;
+  margin: 12px 0;
 }
 
-.teaching-card .duties {
-  margin: 0;
-  padding-left: 20px;
-}
-
-.teaching-card .duties li {
-  margin-bottom: 6px;
-  line-height: 1.6;
-}
-
-.teaching-card .course-link {
-  margin-top: 14px;
-  font-weight: 500;
-}
-
-.teaching-card .course-link a {
-  color: var(--global-theme-color);
-  text-decoration: none;
-}
-
-.teaching-card .course-link a:hover {
-  text-decoration: underline;
-}
-
-@media (max-width: 576px) {
-  .teaching-header {
-    flex-direction: column;
-  }
-  .teaching-date {
-    margin-left: 0;
-    margin-top: 4px;
-  }
-}
 .teaching-card .course-list {
   list-style: none;
   margin: 0;
@@ -98,9 +40,29 @@ nav_title: teaching
 .teaching-card .course-list li {
   display: flex;
   justify-content: space-between;
+  align-items: baseline;
   gap: 16px;
-  padding: 6px 0;
+  padding: 8px 0;
   line-height: 1.5;
+}
+
+.teaching-card .course-list li + li {
+  border-top: 1px solid var(--global-divider-color);
+}
+
+.teaching-card .course-info {
+  flex: 1;
+}
+
+.teaching-card .course-sub {
+  color: var(--global-text-color-light);
+  font-size: 0.9rem;
+  margin-top: 2px;
+}
+
+.teaching-card .course-sub a,
+.teaching-card .course-list .who a {
+  color: var(--global-theme-color);
 }
 
 .teaching-card .course-list .who {
@@ -116,7 +78,10 @@ nav_title: teaching
 @media (max-width: 576px) {
   .teaching-card .course-list li {
     flex-direction: column;
-    gap: 0;
+    gap: 2px;
+  }
+  .teaching-date {
+    margin-left: 0;
   }
 }
 </style>
@@ -124,35 +89,39 @@ nav_title: teaching
 ## Carnegie Mellon University
 
 <div class="teaching-card">
-  <div class="teaching-header">
-    <h3>Inference Algorithms for Language Modeling (11-763)</h3>
-    <span class="teaching-date">Fall 2025</span>
-  </div>
-  <div class="meta">Instructors: <a href="https://www.phontron.com/">Graham Neubig</a>, <a href="https://www.cs.cmu.edu/~abertsch/">Amanda Bertsch</a></div>
-  <hr class="divider">
-  <ul class="duties">
-    <li>Designed assignments and the final project on LLM inference and accuracy-throughput tradeoffs for the first offering of the course</li>
-    <li>Held office hours and helped students debug inference implementations</li>
+  <ul class="course-list">
+    <li>
+      <div class="course-info">
+        <strong>AI Agents (11-768)</strong>
+        <div class="course-sub">
+          <a href="https://dpfried.github.io/">Daniel Fried</a>, <a href="https://www.phontron.com/">Graham Neubig</a>
+          &nbsp;·&nbsp; <a href="https://www.cmu-agents.com">Website</a>
+        </div>
+      </div>
+      <span class="teaching-date">Spring 2027 (upcoming)</span>
+    </li>
+    <li>
+      <div class="course-info">
+        <strong>Inference Algorithms for Language Modeling (11-763)</strong>
+        <div class="course-sub">
+          <a href="https://www.phontron.com/">Graham Neubig</a>, <a href="https://www.cs.cmu.edu/~abertsch/">Amanda Bertsch</a>
+          &nbsp;·&nbsp; <a href="https://www.phontron.com/class/lminference-fall2025/">Website</a>
+          &nbsp;·&nbsp; <a href="https://www.youtube.com/playlist?list=PL8PYTP1V4I8DY15Ob83nmwBAVyNtUQadX">Recordings</a>
+        </div>
+      </div>
+      <span class="teaching-date">Fall 2025</span>
+    </li>
+    <li>
+      <div class="course-info">
+        <strong>Advanced Natural Language Processing (11-711)</strong>
+        <div class="course-sub">
+          <a href="https://www.phontron.com/">Graham Neubig</a>
+          &nbsp;·&nbsp; <a href="https://phontron.com/class/anlp-fall2024/">Website</a>
+        </div>
+      </div>
+      <span class="teaching-date">Fall 2024</span>
+    </li>
   </ul>
-  <div class="course-link">
-    <a href="https://www.phontron.com/class/lminference-fall2025/">Course Website →</a>
-  </div>
-</div>
-
-<div class="teaching-card">
-  <div class="teaching-header">
-    <h3>Advanced Natural Language Processing (11-711)</h3>
-    <span class="teaching-date">Fall 2024</span>
-  </div>
-  <div class="meta">Instructor: <a href="https://www.phontron.com/">Graham Neubig</a></div>
-  <hr class="divider">
-  <ul class="duties">
-    <li>Mentored <strong>4 project teams</strong> on efficient inference and model pruning</li>
-    <li>Built the baseline RAG system used for the retrieval-augmented generation assignment</li>
-  </ul>
-  <div class="course-link">
-    <a href="https://phontron.com/class/anlp-fall2024/">Course Website →</a>
-  </div>
 </div>
 
 ## University of Rochester

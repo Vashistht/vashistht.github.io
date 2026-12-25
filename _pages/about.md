@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: PhD @ Carnegie Mellon
+subtitle:
 news: true
 profile:
   align: right
