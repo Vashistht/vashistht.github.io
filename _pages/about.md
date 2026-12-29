@@ -33,7 +33,7 @@ Hi! 👋
 
 I'm a PhD student at Carnegie Mellon University's [LTI](https://www.lti.cs.cmu.edu), advised by [Emma Strubell](https://strubell.github.io/) and [Zico Kolter](https://zicokolter.com/). Previously, I completed my master's at CMU and my bachelor's in *Physics and Mathematics* at the University of Rochester. I'm also a [UWC](https://www.uwcmahindracollege.org/) alum.
 
-I'm currently interested in **LLM post-training** (RL and distillation) and better understanding **training dynamics**.
+I'm currently interested in **LLM post-training** (RL and distillation) and **training dynamics**. In particular, I aim to build a theoretically grounded understanding of why these methods work or fail, and how they depend on data and training objectives, toward designing better, more efficient methods.
 
 <p class="mentors-prose">
   I've been fortunate to work with great mentors: <a class="mentor-link" href="https://arendu.github.io">Adi Renduchintala</a> and <a class="mentor-link" href="http://kuchaev.com">Oleksii Kuchaiev</a> at <strong>NVIDIA</strong> (<a class="mentor-link" href="https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/">Nemotron</a> Post-Training), <a class="mentor-link" href="https://research.google/people/106565/">Giulia DeSalvo</a> at <strong>DeepMind</strong>, and <a class="mentor-link" href="https://www.andrew.cmu.edu/user/beidic/">Beidi Chen</a>, <a class="mentor-link" href="https://ldery.github.io/#">Lucio Dery</a>, and <a class="mentor-link" href="https://clarasna.com/">Clara Na</a> at <strong>CMU</strong>.
